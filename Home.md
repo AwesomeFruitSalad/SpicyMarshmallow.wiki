@@ -16,4 +16,4 @@ or if you have ssh set up you can use that URL instead:
 
 
 ## Architecture Guidelines 
-To know about the architectural pattern that is being followed in this project, please view [here](#).
+To know about the architectural pattern that is being followed in this project, please view [here](https://github.com/AwesomeFruitSalad/SpicyMarshmallow/wiki/Architecture-Guidelines).
